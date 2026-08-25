@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*_extracted_report.xlsx
+*_extracted_report.csv
